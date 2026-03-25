@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\paulo\\source\\repos\\vooElias\\",
+  "WorkspaceRootPath": "C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|c:\\users\\paulo\\source\\repos\\vooelias\\vooelias\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|c:\\users\\paulo\\documents\\github\\teste-voo\\vooelias\\vooelias\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|solutionrelative:vooelias\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|c:\\users\\paulo\\source\\repos\\vooelias\\vooelias\\voo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\vooelias\\voo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3E8A14C7-DB4F-4BF8-96DA-423AA8C1D452}|vooElias\\vooElias.csproj|solutionrelative:vooelias\\voo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,21 +18,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Voo.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\vooElias\\vooElias\\Voo.cs",
+              "DocumentMoniker": "C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\vooElias\\Voo.cs",
               "RelativeDocumentMoniker": "vooElias\\Voo.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\vooElias\\vooElias\\Voo.cs",
+              "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\vooElias\\Voo.cs",
               "RelativeToolTip": "vooElias\\Voo.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAcwB0AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwAoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-25T19:24:34.235Z",
               "EditorCaption": ""
@@ -41,11 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\paulo\\source\\repos\\vooElias\\vooElias\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\vooElias\\Program.cs",
               "RelativeDocumentMoniker": "vooElias\\Program.cs",
-              "ToolTip": "C:\\Users\\paulo\\source\\repos\\vooElias\\vooElias\\Program.cs",
+              "ToolTip": "C:\\Users\\paulo\\Documents\\GitHub\\teste-voo\\vooElias\\vooElias\\Program.cs",
               "RelativeToolTip": "vooElias\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-25T19:18:04.326Z",
               "EditorCaption": ""

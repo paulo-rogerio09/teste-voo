@@ -10,7 +10,6 @@ namespace vooElias
     {
         static void Main(string[] args)
         {
-            // Criando um voo com 100 poltronas
             Voo meuVoo = new Voo(2045, DateTime.Now, 100);
 
             Console.WriteLine("Voo Número: " + meuVoo.GetVoo());
@@ -19,7 +18,6 @@ namespace vooElias
 
             int poltronaEscolhida = -1;
 
-            // O programa vai rodar até o usuário digitar 0
             while (poltronaEscolhida != 0)
             {
                 try
@@ -33,7 +31,6 @@ namespace vooElias
                     }
                     else if (poltronaEscolhida > 0 && poltronaEscolhida <= 100)
                     {
-                        // O método Ocupa retorna true se conseguiu reservar, e false se já estava ocupada
                         bool conseguiuReservar = meuVoo.Ocupa(poltronaEscolhida);
 
                         if (conseguiuReservar == true)
