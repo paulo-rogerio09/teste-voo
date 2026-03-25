@@ -1,0 +1,7 @@
+C:\Users\paulo\source\repos\vooElias\vooElias\bin\Debug\vooElias.exe.config
+C:\Users\paulo\source\repos\vooElias\vooElias\bin\Debug\vooElias.exe
+C:\Users\paulo\source\repos\vooElias\vooElias\bin\Debug\vooElias.pdb
+C:\Users\paulo\source\repos\vooElias\vooElias\obj\Debug\vooElias.csproj.AssemblyReference.cache
+C:\Users\paulo\source\repos\vooElias\vooElias\obj\Debug\vooElias.csproj.CoreCompileInputs.cache
+C:\Users\paulo\source\repos\vooElias\vooElias\obj\Debug\vooElias.exe
+C:\Users\paulo\source\repos\vooElias\vooElias\obj\Debug\vooElias.pdb
